@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HearthLedger — the Whitfield household budget</title>
+<meta name="description" content="HearthLedger is the Whitfield family's household budget planner: monthly plan, bills calendar, savings goals and a payday routine, all in one small offline site.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="head-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">HL</span>
+      <span class="brand-text">
+        <strong>HearthLedger</strong>
+        <small>The Whitfield household budget</small>
+      </span>
+    </a>
+    <label class="month-pick">
+      <span>Month</span>
+      <select id="month-select" aria-label="Choose month"></select>
+    </label>
+  </div>
+  <nav class="site-nav" aria-label="Sections">
+    <a href="#/" data-route="dashboard">Dashboard</a>
+    <a href="#/budget" data-route="budget">Budget</a>
+    <a href="#/bills" data-route="bills">Bills</a>
+    <a href="#/goals" data-route="goals">Goals</a>
+    <a href="#/guide" data-route="guide">Guide</a>
+  </nav>
+</header>
+
+<main id="app" class="page"></main>
+
+<footer class="site-foot">
+  <p><strong>HearthLedger</strong> is one family's working budget book: a plan for every dollar,
+  a calendar for every bill, and a finish line for every goal. Figures are the Whitfields' own
+  (fictional, and here to show the tools working). The site runs entirely from its own files —
+  no account, no network, nothing leaves this browser.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
